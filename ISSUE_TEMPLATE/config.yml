@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/NCKU-custos/.github/blob/main/SECURITY.md
+    about: Do NOT file a public issue. Use GitHub's private vulnerability reporting on the affected repo.
+  - name: Question or design discussion
+    url: https://github.com/orgs/custos/discussions
+    about: For open-ended questions and design discussions, please use Discussions instead of issues.

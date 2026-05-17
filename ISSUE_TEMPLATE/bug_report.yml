@@ -1,0 +1,80 @@
+name: Bug report
+description: Report a defect in a Custos repository
+labels: [bug, triage]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Please fill in as much as you can.
+
+        **Security issues:** do NOT use this form. Report privately via GitHub's
+        "Report a vulnerability" on the affected repo. See [SECURITY.md](https://github.com/NCKU-custos/.github/blob/main/SECURITY.md).
+
+  - type: input
+    id: repo
+    attributes:
+      label: Which repo
+      description: e.g. custos-perception, custos-interfaces
+      placeholder: custos-<...>
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Version / commit
+      description: Tag or commit SHA where you observed the bug
+    validations:
+      required: true
+
+  - type: dropdown
+    id: distro
+    attributes:
+      label: ROS2 distro
+      options:
+        - lyrical
+        - jazzy
+        - other (please describe in details)
+    validations:
+      required: true
+
+  - type: dropdown
+    id: ubuntu
+    attributes:
+      label: Ubuntu version
+      options:
+        - "26.04"
+        - "24.04"
+        - other
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction steps
+      description: Minimal steps to reproduce. Include exact commands.
+      render: shell
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: Include error messages, logs, screenshots, or bag snippets.
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Anything else
+      description: Hardware setup, related issues, workarounds you've tried.

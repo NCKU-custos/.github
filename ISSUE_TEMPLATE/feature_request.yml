@@ -1,0 +1,43 @@
+name: Feature request
+description: Suggest a new capability for the Custos stack
+labels: [enhancement, triage]
+body:
+  - type: input
+    id: repo
+    attributes:
+      label: Which repo
+      description: Where would this change land?
+      placeholder: custos-<...>
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What use case is currently hard or impossible?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: What change would solve it? Sketch the API, message, or behavior.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Other approaches and why they fall short.
+
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Impact
+      options:
+        - label: This requires a custos-interfaces wire-format change (breaking or non-breaking)
+        - label: This requires a new ADR
+        - label: This affects the public/private boundary (custos-novatek-sdk-wrapper isolation)
