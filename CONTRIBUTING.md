@@ -92,3 +92,14 @@ By submitting a PR, you agree your contribution is licensed under the Apache 2.0
 - **Open a GitHub Discussion** in the relevant repo for design questions.
 - **Open an issue** for a concrete bug or feature request.
 - **Read the ADRs** in [`custos-bringup/docs/adr`](https://github.com/NCKU-custos/custos-bringup/tree/main/docs/adr) for "why is the project set up this way?" questions.
+
+## Issue triage
+
+Issues opened through a template start with the **`triage`** label automatically, and blank issues are disabled — so new issues land *unsorted*, not unlabeled. `triage` is the backlog: things nobody has sorted yet, not a status.
+
+To triage an issue, do one of:
+
+- **Convert it** — replace `triage` with the labels that fit (`bug`, `enhancement`, …) and an assignee; `gh issue transfer` it if it belongs in another repo.
+- **Close it** — duplicate, won't-fix, or already answered (point to the duplicate or an ADR).
+
+Either way, **remove the `triage` label**: that is what takes the issue out of the backlog. An issue still carrying `triage` is still waiting to be sorted.

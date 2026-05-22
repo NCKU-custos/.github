@@ -1,0 +1,12 @@
+name: Brain dump
+description: Capture a raw idea, note, or TODO to sort later.
+title: "[brain dump] "
+labels: [triage]
+body:
+  - type: textarea
+    id: dump
+    attributes:
+      label: Dump
+      description: Whatever's on your mind — half-formed is fine. Sort it during triage.
+    validations:
+      required: true
